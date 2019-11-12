@@ -1,6 +1,4 @@
-
-
-##Testing Infrastructure:
+## Testing Infrastructure:
 ## **1. HTML Generator:**
 
 ### **1.1 Implementation:**
@@ -20,7 +18,7 @@ The implementation has the following workflow:
   - Checks for the existence of all the image paths (connpane.png, block diagram images etc. ,)
 
 
-####**File/Folder structure of testSuite:**
+#### **File/Folder structure of testSuite:**
  <em> testSuite </em> has following files/folders: 
    - <em> sequencer.py </em> : Sequencer that walks the <em> src/HTMLGenerator/testSuite/tests/enabled </em> directory and calls the <em> converter.py </em> and <em> asserter.py </em>
    
@@ -53,7 +51,8 @@ For testing the <b> File Type </b> and<b> Folder Structure</b>:
 1. Poly VI
 1. Dynamic Dispatch
 1. Nested folder structure
-1. LLB 
+1. LLB
+
 For testing the <b> Object Type: </b>
 1. Case structure
 1. Nested Case Structure
@@ -68,6 +67,7 @@ For testing the <b> Object Type: </b>
 1. Diagram disable structure
 1. For loop
 1. While loop
+
 The following is a format of these JSON files:
 ``` JSON
 {
@@ -108,7 +108,7 @@ Run the _build/HTMLGenerator/GeneratorUI-Advanced.vi_ with:
     - File(s)/Folder to convert: The Absolute path that has the source file(s)/Folder in src/testAssets that you want to convert.
 
 
-###How the test-Suite runs:
+### How the test-Suite runs:
 * Run the <em>sequencer.py</em> located in the /src/HTMLGenerator/testSuite folder. 
 * <em>sequencer.py</em> walks the "tests" directory and calls the <em>converter.py</em> with each test case and corresponding paths to convert source file/folder(s) using <em>Converter.vi</em>. A temporary directory is created into which the <em>Converter.vi</em> writes the output.
 * <em>converter.py</em> then calls asserter to perform comparision of src/referenceAssets and the files generated in the temporary directory as mentioned in the expectedPath and expectedContent paths in the test case(json files).
