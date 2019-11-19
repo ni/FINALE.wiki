@@ -10,7 +10,8 @@ FINALE has two parts, the HTML Generator and the WebApp. The HTML Generator conv
 -  [npm http-server](https://www.npmjs.com/package/http-server)
 #### **Running FINALE:**
 Follow these instructions to run the FINALE using http-server:
-- Copy over the prebuilt zip file “build.zip” at \\in-ban-fs2\RD_new\LabVIEW\FINALE into desired location and extract the file.
+- If you have the repository built and set up as shown in README.md, proceed to the next step.
+
 - Converting the G-Code to JSON: 
    - Navigate to HTMLGenerator in the build folder. 
 
