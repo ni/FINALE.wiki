@@ -4,7 +4,7 @@
 ## Installation guide for Users: 
 #### **Prerequisites**: 
 FINALE has two parts, the HTML Generator and the WebApp. The HTML Generator converts G-Code to metadata in the form of JSONs, images etc. These are input to the WebApp which opens a web-based viewer for the files converted. 
--  Labview
+-  LabVIEW
 - Browser: Google Chrome 
 -  [npm](https://www.npmjs.com/get-npm)
 -  [npm http-server](https://www.npmjs.com/package/http-server)
